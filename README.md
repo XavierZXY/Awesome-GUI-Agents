@@ -88,6 +88,7 @@ Where $s_t$ is the state, $h_t$ is the history, $\mathcal{M}$ is the memory temp
 | **AndroidWorld** | Android Simulator | Dynamic interaction and exploration |
 | **MemGUI-Bench** | Mobile GUI | Long-term memory & cross-app information retention |
 | **ProBench** | Mobile GUI | Process-related assessment (step-by-step accuracy) |
+| **[ClawBench](https://github.com/reacher-z/ClawBench)** | Production websites | 153 everyday browser tasks across 144 live sites, evaluated with request interception and execution traces |
 
 ---
 

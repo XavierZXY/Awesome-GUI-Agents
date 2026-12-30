@@ -65,6 +65,7 @@ The field has shifted from static **Behavioral Cloning** to **Online Reinforceme
 To solve "Long-horizon Task Collapse," agents now incorporate episodic and hierarchical memory.
 
 * **History-Aware Reasoning (HAR)**: Encourages self-reflection on past errors to maintain stability in complex interaction chains.
+* **Visual working memory ([TickCUA](https://arxiv.org/abs/2612.44286))**: Store a visual key while an alert is visible, then match it to the correct row after the list is sorted. Reversing the alert order tests whether the agent can make different clicks on the same final screen.
 * **UI-Mem Hierarchy**:
 * **High-level Workflows**: Global task strategies (e.g., "Send Email").
 * **Mid-level Skills**: Atomic operations like "Fill Form".
